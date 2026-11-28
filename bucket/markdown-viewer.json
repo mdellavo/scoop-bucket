@@ -1,17 +1,17 @@
 {
-    "version": "0.15.0",
+    "version": "0.15.1",
     "description": "Render Markdown with GitHub styling and live-reload it in your browser",
     "homepage": "https://github.com/mdellavo/markdown-viewer",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mdellavo/markdown-viewer/releases/download/v0.15.0/markdown-viewer-x86_64-pc-windows-msvc.zip",
-            "hash": "9cdb8d85d9e212b33ac1affecb9860720c7581d9d99c73ff2b9f3245f58dcee5",
+            "url": "https://github.com/mdellavo/markdown-viewer/releases/download/v0.15.1/markdown-viewer-x86_64-pc-windows-msvc.zip",
+            "hash": "7bb9ffeac6c4391c63155ceed00c112dc488123ed81ded8dd8daad2523e10bf1",
             "extract_dir": "markdown-viewer-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/mdellavo/markdown-viewer/releases/download/v0.15.0/markdown-viewer-aarch64-pc-windows-msvc.zip",
-            "hash": "7464a747a7a57685c1e30e37e32bbc4ce9d5ea6d0b89a02743915d8db0348ffa",
+            "url": "https://github.com/mdellavo/markdown-viewer/releases/download/v0.15.1/markdown-viewer-aarch64-pc-windows-msvc.zip",
+            "hash": "f5336fa918870315c90edb5bfed025cef2078da8bd0653360a836b6399d4f045",
             "extract_dir": "markdown-viewer-aarch64-pc-windows-msvc"
         }
     },
