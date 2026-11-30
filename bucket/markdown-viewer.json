@@ -6,12 +6,12 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/mdellavo/markdown-viewer/releases/download/v0.20.1/markdown-viewer-x86_64-pc-windows-msvc.zip",
-            "hash": "",
+            "hash": "b0bcfd923b028f4a35f725d6df94ab656ebb5c72b88d1da851246c8ec4efc266",
             "extract_dir": "markdown-viewer-x86_64-pc-windows-msvc"
         },
         "arm64": {
             "url": "https://github.com/mdellavo/markdown-viewer/releases/download/v0.20.1/markdown-viewer-aarch64-pc-windows-msvc.zip",
-            "hash": "",
+            "hash": "ad66e52b4204c7dd4ea4134bb716a7df7fb0dbb0ca550ec3732ffff5e6c3e277",
             "extract_dir": "markdown-viewer-aarch64-pc-windows-msvc"
         }
     },
