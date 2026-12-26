@@ -11,3 +11,7 @@ scoop install mdellavo/markdown-viewer
 
 `bucket/markdown-viewer.json` is updated automatically by the
 markdown-viewer release workflow; don't edit it by hand.
+
+## License
+
+Licensed under the GNU General Public License v3.0 or later. See [LICENSE](LICENSE).
